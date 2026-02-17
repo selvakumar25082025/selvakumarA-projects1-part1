@@ -1,24 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RecipeJS - Your Functional Cooking Companion</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>RecipeJS App</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>🍳 RecipeJS</h1>
-    <p>Your Functional Cooking Companion</p>
-  </header>
+    <h1>🍽 RecipeJS</h1>
 
-  <main>
-    <div id="recipe-container">
-      <!-- Recipe cards will be rendered here by JavaScript -->
+    <!-- =======================
+         FILTER & SORT CONTROLS
+    ======================== -->
+    <div class="controls">
+
+        <h3>Filter Recipes</h3>
+        <button id="allBtn">All Recipes</button>
+        <button id="easyBtn">Easy Recipes</button>
+        <button id="mediumBtn">Medium Recipes</button>
+        <button id="hardBtn">Hard Recipes</button>
+        <button id="quickBtn">Quick Recipes (Under 30 min)</button>
+
+        <h3>Sort Recipes</h3>
+        <button id="nameSortBtn">Name (A–Z)</button>
+        <button id="timeSortBtn">Time (Fastest First)</button>
+
     </div>
-  </main>
 
-  <script src="app.js"></script>
+    <!-- =======================
+         RECIPE DISPLAY AREA
+    ======================== -->
+    <div id="recipeContainer">
+        <!-- Recipes will be rendered here dynamically using JavaScript -->
+    </div>
+
+    <!-- =======================
+         JAVASCRIPT FILE
+    ======================== -->
+    <script src="script.js"></script>
+
 </body>
 </html>
